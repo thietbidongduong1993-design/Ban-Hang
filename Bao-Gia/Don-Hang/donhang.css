@@ -43,10 +43,9 @@ body {
   left: 2mm;
 }
 .logo-box img {
-  max-width: 55mm;
-  max-height: 65mm;
-  object-fit: contain;
-  top: 10mm;
+    width: 150px;
+    height: 120px;
+    object-fit: contain;
 }
 .company {
   z-index: 1;

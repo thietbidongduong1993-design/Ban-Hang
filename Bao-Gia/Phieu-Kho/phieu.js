@@ -97,34 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   })();
 
-  // =================================================
-  // 4. LOGO VÀ CON DẤU
-  // =================================================
-
-  const logo = phieu.querySelector('[data-image="logo"]');
-
-  const conDau = phieu.querySelector('[data-image="conDau"]');
-
-  if (logo) {
-    logo.src = "../images/logo1.png";
-
-    logo.onerror = function () {
-      console.error("Không tải được logo.");
-    };
-  }
-
-  if (conDau) {
-    conDau.src = "../images/logo.png";
-
-    conDau.onerror = function () {
-      console.error("Không tải được con dấu.");
-    };
-  }
-
-  // =================================================
-  // 5. THÔNG TIN PHIẾU
-  // =================================================
-  // =================================================
+ // =================================================
   // 5. THÔNG TIN PHIẾU
   // =================================================
 

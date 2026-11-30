@@ -22,8 +22,12 @@
             <div class="dia-chi-cty" data-field="dienThoaiCongTy"></div>
           </div>
 
-          <img class="logo" data-image="logo" alt="Logo công ty" />
-          <img class="con-dau" data-image="conDau" alt="Con dấu công ty" />
+          <img class="logo" data-company-image="logo.png" alt="Logo công ty" />
+          <img
+            class="con-dau"
+            data-company-image="con-dau.png"
+            alt="Con dấu công ty"
+          />
         </header>
 
         <!-- TIÊU ĐỀ -->
@@ -31,22 +35,20 @@
 
         <!-- NGÀY LẬP -->
         <div class="ngay-phieu">
-    <span data-field="ngayLap"></span>
-</div>
+          <span data-field="ngayLap"></span>
+        </div>
 
-<div class="so-phieu">
+        <div class="so-phieu">
+          <div class="quyen-so">
+            Quyển số:
+            <b data-field="quyenSo">10</b>
+          </div>
 
-    <div class="quyen-so">
-        Quyển số:
-        <b data-field="quyenSo">10</b>
-    </div>
-
-    <div class="phieu-so">
-        Phiếu số:
-        <input type="text" id="soPhieuXuatKho" value="00045">
-    </div>
-
-</div>
+          <div class="phieu-so">
+            Phiếu số:
+            <input type="text" id="soPhieuXuatKho" value="00045" />
+          </div>
+        </div>
 
         <!-- THÔNG TIN KHÁCH HÀNG -->
         <section class="thong-tin-khach">
@@ -120,7 +122,8 @@
 
     <!-- JAVASCRIPT PHIẾU -->
     <script src="../Don-Hang/PDF/PDFChung.js"></script>
-     <script src="../../Thong-Tin/thongtin.js"></script>
+    <script src="../../Thong-Tin/thongtin.js"></script>
+    <script src="../../Thong-Tin/Anh.js"></script>
     <script src="./phieu.js"></script>
   </body>
 </html>

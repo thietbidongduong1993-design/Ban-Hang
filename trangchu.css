@@ -472,50 +472,64 @@ body {
     font-size: 10px;
   }
 }
-.btn-cai-dat-cong-ty {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  width: 90%;
-  max-width: 450px;
-  min-height: 65px;
-  margin: 8px auto 25px;
-  padding: 12px 18px;
 
-  background: linear-gradient(135deg, #11998e, #075e54);
-  color: white;
-
-  border: none;
-  border-radius: 14px;
-
-  font-size: 17px;
-  font-weight: 800;
-  letter-spacing: 0.3px;
-
-  box-shadow: 0 5px 12px rgba(0, 80, 70, 0.25);
-  cursor: pointer;
-  transition: 0.2s;
+/* Khung chứa hai nút */
+.nhom-nut-chinh {
+    display: flex;
+    width: 100%;
+    gap: 12px;
+    align-items: stretch;
+    margin: 8px auto 25px;
 }
 
-.icon-cai-dat {
-  font-size: 27px;
-}
+/* Cả hai nút */
+.nhom-nut-chinh button {
+    flex: 1;
+    width: 50%;
+    min-width: 0;
+    min-height: 65px;
+    margin: 0;
+    padding: 10px 8px;
 
-.mui-ten {
-  font-size: 30px;
-  line-height: 1;
-}
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-.btn-cai-dat-cong-ty:active {
-  transform: scale(0.97);
-  box-shadow: 0 2px 5px rgba(0, 80, 70, 0.2);
-}
+    color: white;
+    border: none;
+    border-radius: 14px;
 
-@media (max-width: 480px) {
-  .btn-cai-dat-cong-ty {
-    width: 94%;
-    min-height: 62px;
     font-size: 15px;
-  }
+    font-weight: 800;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Nút cài đặt công ty */
+.btn-cai-dat-cong-ty {
+    background: linear-gradient(135deg, #11998e, #075e54);
+    box-shadow: 0 5px 12px rgba(0,80,70,0.25);
+}
+
+/* Nút tải ảnh */
+.btn-tai-anh {
+    background: linear-gradient(135deg, #11998e, #075e54);
+    box-shadow: 0 5px 12px rgba(20,70,150,0.25);
+}
+
+.nhom-nut-chinh button:active {
+    transform: scale(0.97);
+}
+
+/* Điện thoại */
+@media (max-width: 480px) {
+    .nhom-nut-chinh {
+        gap: 8px;
+    }
+
+    .nhom-nut-chinh button {
+        min-height: 62px;
+        font-size: 13px;
+        padding: 8px 5px;
+    }
 }

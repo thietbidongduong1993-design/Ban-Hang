@@ -112,8 +112,9 @@ body {
   position: absolute;
   left: 7mm;
   top: 25mm;
-  width: 45mm;
-  height: auto !important;
+  width: 120px;
+    height: 130px;
+  
 
   max-width: none !important;
   max-height: none !important;

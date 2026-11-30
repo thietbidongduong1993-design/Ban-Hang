@@ -11,15 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const oTamUng = document.getElementById("tienTamUng");
   const btnPDF = document.getElementById("btnXuatPDF");
 
-  // Đường dẫn ảnh: thư mục ThanhToan nằm cùng cấp với thư mục images.
-  const logo = phieu.querySelector('[data-image="logo"]');
 
-  if (logo) {
-    logo.src = "../images/logo.png";
-    logo.onerror = function () {
-      console.error("Không tải được ../images/logo.png");
-    };
-  }
 
   function ganText(field, value) {
     const el = phieu.querySelector('[data-field="' + field + '"]');
