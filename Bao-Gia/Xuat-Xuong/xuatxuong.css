@@ -122,7 +122,7 @@ body {
 .seal-area {
   position: absolute;
   right: 15mm;
-  top:  15mm !important;
+  top:  16mm !important;
   width: 30mm;
   height: 40mm;
   z-index: 2;
