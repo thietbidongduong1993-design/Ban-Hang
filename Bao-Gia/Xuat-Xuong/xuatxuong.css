@@ -122,7 +122,7 @@ body {
 .seal-area {
   position: absolute;
   right: 15mm;
-  top: 10mm;
+  top: 15mm;
   width: 30mm;
   height: 40mm;
   z-index: 2;
@@ -517,4 +517,8 @@ input {
   display: inline !important;
   white-space: nowrap !important;
 }
-
+@media print {
+  .company-en {
+    font-size: 12px !important;
+  }
+}
