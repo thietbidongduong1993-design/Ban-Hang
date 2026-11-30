@@ -298,6 +298,8 @@ document.addEventListener("DOMContentLoaded", function () {
       if (conDau) {
         conDau.style.width = "32mm";
         conDau.style.height = "32mm";
+        conDau.style.top = "10mm";
+        conDau.style.right = "15mm";
       }
 
       await window.PDFChung.xuat({
