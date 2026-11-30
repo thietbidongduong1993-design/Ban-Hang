@@ -487,8 +487,8 @@ input {
 }
 /* Khối thông tin công ty - chiếm 60% trang, bên trái */
 .company-vn {
-  width: 60% !important;
-  max-width: 60% !important;
+  width: 53% !important;
+  max-width: 53% !important;
   margin: 0 auto 0 0 !important;
   padding: 0;
   text-align: left !important;
