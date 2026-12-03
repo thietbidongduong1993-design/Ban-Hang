@@ -534,12 +534,7 @@ td .product-name {
     gap: 10px;
     padding: 11px;
   }
-
-  .collection-form .field:nth-child(4) {
-    grid-column: span 2;
-  }
-
-  .btn-collect {
+.btn-collect {
     grid-column: span 2;
     width: 100%;
   }
