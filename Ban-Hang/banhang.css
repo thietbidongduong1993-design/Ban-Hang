@@ -920,15 +920,9 @@ body.dang-xuat-pdf .invoice-detail-panel .items-table select {
 
 /* Hiển thị trên điện thoại */
 @media (max-width: 600px) {
-   .field {
-    width: 100%;
-  }
-  /* Hai ô Hình thức thu và Nội dung thu nằm cùng dòng */
-  .field:has(#phuongThuc),
-  .field:has(#ghiChuThanhToan) {
-    width: 50%;
-    box-sizing: border-box;
-  }
+.field {
+  width: 100%;
+}
   
   .saved-invoice-filter {
     gap: 7px;
