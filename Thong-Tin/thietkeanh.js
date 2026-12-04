@@ -261,10 +261,10 @@
 
       // Khung ảnh cố định: ảnh lớn/nhỏ đều được căn vừa khít bên trong,
       // giữ nguyên tỷ lệ để không méo và không cắt mất sản phẩm.
-      const x = 770,
+      const x = 695,
         y = 185,
-        w = 625,
-        h = 610;
+        w = 700,
+        h = 660;
       const grad = ctx.createRadialGradient(
         x + w / 2,
         y + h / 2,
