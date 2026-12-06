@@ -1,0 +1,73 @@
+/* =====================================================
+   PHIẾU XUẤT KHO - BỐ CỤC THIẾT KẾ LẠI
+   Khổ A4, không sử dụng logo
+   ===================================================== */
+:root { --page-width: 190mm; --green: #28542b; --line: #222; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { padding: 14px; background: #eee; color: #111; font-family: "Times New Roman", Times, serif; }
+.phieu-buttons { width: var(--page-width); max-width: 100%; margin: 0 auto 12px; text-align: right; }
+.phieu-buttons button { border: 0; border-radius: 4px; padding: 10px 20px; background: #28542b; color: #fff; font: bold 14px Arial, sans-serif; cursor: pointer; }
+.phieu-buttons button:disabled { opacity: .65; cursor: wait; }
+#vungTaoPhieu { width: var(--page-width); max-width: 100%; margin: 0 auto; background: #fff; }
+#vungTaoPhieu .phieu { width: 100%; min-height: 0; padding: 7mm 3mm 4mm; background: #fff; }
+
+/* ĐẦU TRANG: công ty bên trái, mẫu số và con dấu bên phải */
+.dau-trang { display: grid; grid-template-columns: minmax(0, 1fr) 74mm; column-gap: 5mm; align-items: start; min-height: 0; width: 100%; }
+.thong-tin-cty { min-width: 0; padding-top: 1mm; }
+.ten-cty { color: #9b1717; font-size: 16px; line-height: 1.18; font-weight: bold; text-transform: uppercase; margin: 0 0 2mm; }
+.ma-so-thue { font-weight: bold; }
+.dia-chi-cty { font-size: 11.5px; line-height: 1.35; font-weight: normal; margin: 0 0 1mm; }
+.khoi-mau-so { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.ten-cty-en { width: 100%; text-align: center; font-size: 12px; line-height: 1.25; font-weight: bold; font-style: italic; }
+.con-dau { display: block; width: 130px; height: 130px; min-width: 130px; min-height: 130px; max-width: 130px; max-height: 130px; margin: 2mm auto 0; object-fit: contain; }
+
+.tieu-de-phieu { margin: 2mm 0 1.5mm; padding: 0 0 2mm; border-bottom: 1px solid #333; text-align: center; font-size: 27px; line-height: 1.15; font-weight: bold; }
+.ngay-phieu { margin: 0; padding: 1mm 0 2mm; text-align: center; font-size: 16px; line-height: 1.2; font-style: italic; font-weight: bold; }
+.so-phieu { display: flex; flex-direction: column; align-items: flex-end; gap: 1mm; padding-right: 9mm; margin: 0 0 3mm; }
+.quyen-so, .phieu-so { min-width: 40mm; text-align: right; font-size: 13px; line-height: 1.25; font-weight: bold; }
+.quyen-so { color: #111; }
+.phieu-so { display: flex; justify-content: flex-end; align-items: center; gap: 3mm; color: #c00000; }
+#soPhieuXuatKho { width: 20mm; padding: 0; border: 0; outline: 0; background: transparent; color: #c00000; text-align: right; font: bold 13px "Times New Roman", Times, serif; }
+
+.thong-tin-khach { display: grid; grid-template-columns: 1fr 1fr; width: 100%; border: 1px solid var(--line); font-size: 12px; font-weight: bold; }
+.thong-tin-khach > div { display: flex; align-items: center; min-width: 0; min-height: 8.5mm; padding: 1.5mm 2mm; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.thong-tin-khach > div:nth-child(2n) { border-right: 0; }
+.thong-tin-khach > div:nth-last-child(-n+2) { border-bottom: 0; }
+.thong-tin-khach span { margin-left: 1mm; font-weight: normal; }
+
+.bang-phieu { width: 100%; margin: 3mm 0 0; border-collapse: collapse; table-layout: fixed; font-size: 11px; }
+.bang-phieu th { padding: 2mm 1mm; border: 1px solid #111; background: var(--green); color: #fff; text-align: center; vertical-align: middle; font-size: 10px; }
+.bang-phieu td { height: 10.5mm; padding: 1.5mm 1.2mm; border: 1px solid #111; text-align: center; vertical-align: middle; overflow-wrap: anywhere; }
+.cot-ten-hang { width: 39%; } .cot-dvt { width: 11%; } .cot-so-luong { width: 10%; } .cot-thuc-nhan { width: 14%; } .cot-bang-chu { width: 26%; }
+.bang-phieu td:nth-child(1) { text-align: left; font-size: 12px; font-weight: bold; }
+.bang-phieu td:nth-child(2) { font-size: 11px; font-weight: bold; }
+.bang-phieu td:nth-child(3), .bang-phieu td:nth-child(4) { font-size: 13px; font-weight: bold; }
+.bang-phieu td:nth-child(4) { color: #0000b8; }
+.bang-phieu td:nth-child(5) { font-size: 11px; font-weight: bold; font-style: italic; text-align: center; text-transform: capitalize; }
+
+.ghi-chu { width: 100%; margin: 2mm 0 0; padding: 2mm 3mm; border: 1px solid #555; font-size: 11px; line-height: 1.35; font-style: italic; }
+.ghi-chu p { margin: 1mm 0 0; padding-bottom: 1mm; border-bottom: 1px dotted #777; }
+.ghi-chu p:last-child { margin-bottom: 0; }
+.ky-ten { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; margin-top: 5mm; text-align: center; }
+.ky-ten div { min-height: 28mm; padding: 2mm 1mm; font-size: 15px; font-weight: bold; }
+
+@media print {
+  @page { size: A4 portrait; margin: 8mm; }
+  html, body { width: auto; margin: 0; padding: 0; background: #fff; }
+  .phieu-buttons { display: none !important; }
+  #vungTaoPhieu { width: 190mm; max-width: none; margin: 0; }
+  #vungTaoPhieu .phieu { padding: 2mm 0 0; }
+  .bang-phieu tr, .thong-tin-khach, .ghi-chu, .ky-ten { break-inside: avoid; page-break-inside: avoid; }
+}
+@media screen and (max-width: 700px) {
+  body { padding: 8px; }
+  #vungTaoPhieu { width: 190mm; max-width: none; transform-origin: top left; }
+  .phieu-buttons { width: 100%; }
+}
+
+
+/* Dịch chuyển đồng bộ tiêu đề PHIẾU XUẤT KHO và toàn bộ nội dung bên dưới lên 2 dòng */
+.noi-dung-phieu {
+  margin-top: -10mm;
+}
