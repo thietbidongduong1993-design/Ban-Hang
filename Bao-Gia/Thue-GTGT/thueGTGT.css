@@ -251,6 +251,7 @@ body {
   width: fit-content;
   max-width: 85%;
   margin: 0 auto;
+    margin-top: -20mm;
   padding: 2mm 8mm;
   border: 1px solid #d77;
   color: #d77;
@@ -400,7 +401,12 @@ table td:nth-child(1) {
   text-align: center !important;
   vertical-align: middle !important;
 }
-
+/* CĂN GIỮA CỘT DVT */
+table th:nth-child(3),
+table td:nth-child(3) {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
 /* CĂN GIỮA CỘT SỐ LƯỢNG */
 table th:nth-child(4),
 table td:nth-child(4) {
