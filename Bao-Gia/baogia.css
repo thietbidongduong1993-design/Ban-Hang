@@ -761,7 +761,7 @@ body {
   /* Tên hàng hóa */
   #bangHoaDon th:nth-child(3),
   #bangHoaDon td:nth-child(3) {
-    width: 37%;
+    width: 40%;
   }
 
   /* ĐVT */
@@ -773,7 +773,7 @@ body {
   /* Đơn giá */
   #bangHoaDon th:nth-child(5),
   #bangHoaDon td:nth-child(5) {
-    width: 16%;
+    width: 14%;
   }
 
   /* Số lượng */
@@ -785,7 +785,7 @@ body {
   /* Thành tiền */
   #bangHoaDon th:nth-child(7),
   #bangHoaDon td:nth-child(7) {
-    width: 17%;
+    width: 16%;
   }
 
   /* Xóa */
