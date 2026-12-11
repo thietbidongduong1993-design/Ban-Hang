@@ -761,7 +761,7 @@ body {
   /* Tên hàng hóa */
   #bangHoaDon th:nth-child(3),
   #bangHoaDon td:nth-child(3) {
-    width: 41%;
+    width: 40%;
   }
 
   /* ĐVT */
@@ -773,7 +773,7 @@ body {
   /* Đơn giá */
   #bangHoaDon th:nth-child(5),
   #bangHoaDon td:nth-child(5) {
-    width: 14%;
+    width: 15%;
   }
 
   /* Số lượng */
