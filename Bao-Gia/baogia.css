@@ -748,7 +748,9 @@ body {
     padding: 5px;
     font-size: 13px;
   }
+/* CHIA LẠI CHIỀU RỘNG CÁC CỘT */
 
+  /* Ẩn TT và Mã hàng */
   #bangHoaDon th:nth-child(1),
   #bangHoaDon td:nth-child(1),
   #bangHoaDon th:nth-child(2),
@@ -756,31 +758,44 @@ body {
     display: none;
   }
 
+  /* Tên hàng hóa */
   #bangHoaDon th:nth-child(3),
   #bangHoaDon td:nth-child(3) {
-    width: 150px;
-    font-size: 16px;
+    width: 37%;
   }
 
+  /* ĐVT */
   #bangHoaDon th:nth-child(4),
   #bangHoaDon td:nth-child(4) {
-    width: 50px;
+    width: 13%;
   }
 
+  /* Đơn giá */
   #bangHoaDon th:nth-child(5),
   #bangHoaDon td:nth-child(5) {
-    width: 60px;
+    width: 16%;
   }
 
+  /* Số lượng */
   #bangHoaDon th:nth-child(6),
   #bangHoaDon td:nth-child(6) {
-    width: 40px;
+    width: 9%;
   }
 
+  /* Thành tiền */
   #bangHoaDon th:nth-child(7),
   #bangHoaDon td:nth-child(7) {
-    width: 60px;
+    width: 17%;
   }
+
+  /* Xóa */
+  #bangHoaDon th:nth-child(8),
+  #bangHoaDon td:nth-child(8) {
+    width: 8%;
+  }
+
+
+
 
   .total-box {
     width: 100%;
