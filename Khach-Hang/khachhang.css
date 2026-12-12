@@ -474,3 +474,12 @@ footer {
     font-weight: bold;
     border-radius: 8px;
 }
+#btnThongSo{
+    display: block;
+    width: 100%;
+    height: 60px;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+}
